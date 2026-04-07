@@ -1,3 +1,12 @@
+
+### How to "Install"
+1. Download the latest release
+2. Extract the zip
+3. Run setup.bat as Administrator
+4. Double-click Perocain.exe (in VM only!)
+
+
+
 # Perocain.exe - Epilepsy GDI Malware by dailyhacking1
 
 **⚠️ EXTREME DESTRUCTIVE MALWARE ⚠️**
