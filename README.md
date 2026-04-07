@@ -7,15 +7,6 @@ This is a full Monoxide-style GDI trojan with **three big warnings**, insane fla
 Made **ONLY for educational / TikTok entertainment purposes**.  
 **NEVER run on real hardware or anyone's PC without consent.**
 
-## Features
-- 3 scary warnings (including epilepsy + hardware damage)
-- Full brightness white strobes + rainbow chaos + Sierpiński triangles + red bullseyes
-- Demonic bytebeat audio at MAX volume
-- Multi-threaded CPU burner → fans spin like a jet engine
-- Giant smiling "TO INFINITY AND BEYOND" BSOD
-- MBR overwrite → PC becomes unbootable
-- Auto-start for extra chaos
-
 ## How to Build
 1. Open Visual Studio (Community)
 2. New → Win32 Console Application → name `Perocain`
