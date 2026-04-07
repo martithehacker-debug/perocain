@@ -5,13 +5,7 @@
 3. Run setup.bat as Administrator
 4. Double-click Perocain.exe (in VM only!)
 
-
-
 # Perocain.exe - Epilepsy GDI Malware by dailyhacking1
-
-**⚠️ EXTREME DESTRUCTIVE MALWARE ⚠️**
-
-This is a full Monoxide-style GDI trojan with **three big warnings**, insane flashing epilepsy effects, max volume screams, CPU overload (fans go nuclear), smiley BSOD, and MBR overwrite.
 
 Made **ONLY for educational / TikTok entertainment purposes**.  
 **NEVER run on real hardware or anyone's PC without consent.**
